@@ -1,29 +1,29 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.16",
-  "datum": "2026-11-25",
+  "version": "1.0.17",
+  "datum": "2026-11-28",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Aktualisieren noch einfacher: Bevor sich das Programm schließt, steht da, dass es sich nach etwa einer Minute von selbst wieder öffnet. Klappt es einmal nicht, sagt es das beim nächsten Start und installiert die neue Version mit einem Knopf",
-    "„Selbst installieren“ lädt die neue Version im Programm und öffnet sie – ohne Umweg über die Webseite",
-    "Unten in der Seitenleiste führt „Kaufen“ direkt zur Lizenz, bis Sie gekauft haben"
+    "Neuer Start: Beim ersten Öffnen fragt das Programm, wie Sie anfangen möchten – erst die Beispieldaten ansehen oder gleich mit Ihren eigenen Daten",
+    "Das Fenster öffnet sich so, wie Sie es verlassen haben: in derselben Größe, an derselben Stelle, auch im Vollbild",
+    "Tabellen aus Excel, Numbers und CSV kommen noch zuverlässiger an, auch Postleitzahlen mit führender Null wie 01067"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.16/vermieter-os-pro-1.0.16-mac.zip",
-      "sha256": "6378d058342d69f44970486c461a9e8933142a600c6405ee8d0f2108da35bec9",
-      "bytes": 234119677,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.17/vermieter-os-pro-1.0.17-mac.zip",
+      "sha256": "5e8e56b7bef43b221b0684e1dea45f5515f993020bf947ee101a0dcfe28eacfc",
+      "bytes": 234128355,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.16/vermieter-os-pro-1.0.16.dmg",
-        "sha256": "908ab3cf4664d4476a4eaa54664353ce8a686e94e74d420fa6cbbb9f60fcc84c",
-        "bytes": 234752028
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.17/vermieter-os-pro-1.0.17.dmg",
+        "sha256": "ed7e7b5cf2847ae0bf11b1bc768593497a2af544edaf5e6830feb88fcc1cf279",
+        "bytes": 234748508
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.16/vermieter-os-pro-1.0.16-setup.exe",
-      "sha256": "f80f0b29a0ad5062cf72353cfd0ae8f32e46ec2cb9b6b6599d553ad4ad9c4322",
-      "bytes": 220019528
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.17/vermieter-os-pro-1.0.17-setup.exe",
+      "sha256": "9d06ee26d72719dc6072fa2f174257aad8820e55a81ad196da48389d2b68e9cb",
+      "bytes": 220014916
     }
   }
 }
