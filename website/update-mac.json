@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.17",
+  "currentRelease": "1.0.18",
   "releases": [
     {
-      "version": "1.0.17",
+      "version": "1.0.18",
       "updateTo": {
-        "version": "1.0.17",
-        "pub_date": "2026-11-28T20:16:40+01:00",
-        "notes": "Neuer Start: Beim ersten Öffnen fragt das Programm, wie Sie anfangen möchten – erst die Beispieldaten ansehen oder gleich mit Ihren eigenen Daten\nDas Fenster öffnet sich so, wie Sie es verlassen haben: in derselben Größe, an derselben Stelle, auch im Vollbild\nTabellen aus Excel, Numbers und CSV kommen noch zuverlässiger an, auch Postleitzahlen mit führender Null wie 01067",
-        "name": "1.0.17",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.17/vermieter-os-pro-1.0.17-mac.zip"
+        "version": "1.0.18",
+        "pub_date": "2026-12-03T22:51:35+01:00",
+        "notes": "Im Büro und am Laptop arbeiten: Über einen gemeinsamen Ordner (etwa iCloud Drive, Dropbox, OneDrive oder ein NAS) holt sich jeder Rechner beim Öffnen den neuesten Stand – samt Belegen. Wurde auf beiden gearbeitet, fragt das Programm und zeigt, was fehlen würde\nUnterlagen für den Steuerberater: Prüfliste, Übersicht, Anlage V, Einnahmen je Mieter, Schuldzinsen je Darlehen und Belege – als ZIP per E-Mail oder als Ordner\nDie Betriebskostenabrechnung weist haushaltsnahe Dienstleistungen und Handwerkerleistungen nach § 35a EStG für die Steuererklärung der Mieter aus\nWohnungsgeberbestätigung und Mietschuldenfreiheitsbescheinigung mit einem Klick in der Mieterakte\nQR-Code zum Bezahlen (GiroCode) auf Betriebskosten-Nachzahlungen und Mahnungen",
+        "name": "1.0.18",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.18/vermieter-os-pro-1.0.18-mac.zip"
       }
     }
   ]
