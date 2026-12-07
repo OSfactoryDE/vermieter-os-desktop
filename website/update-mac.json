@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.18",
+  "currentRelease": "1.0.19",
   "releases": [
     {
-      "version": "1.0.18",
+      "version": "1.0.19",
       "updateTo": {
-        "version": "1.0.18",
-        "pub_date": "2026-12-03T22:51:35+01:00",
-        "notes": "Im Büro und am Laptop arbeiten: Über einen gemeinsamen Ordner (etwa iCloud Drive, Dropbox, OneDrive oder ein NAS) holt sich jeder Rechner beim Öffnen den neuesten Stand – samt Belegen. Wurde auf beiden gearbeitet, fragt das Programm und zeigt, was fehlen würde\nUnterlagen für den Steuerberater: Prüfliste, Übersicht, Anlage V, Einnahmen je Mieter, Schuldzinsen je Darlehen und Belege – als ZIP per E-Mail oder als Ordner\nDie Betriebskostenabrechnung weist haushaltsnahe Dienstleistungen und Handwerkerleistungen nach § 35a EStG für die Steuererklärung der Mieter aus\nWohnungsgeberbestätigung und Mietschuldenfreiheitsbescheinigung mit einem Klick in der Mieterakte\nQR-Code zum Bezahlen (GiroCode) auf Betriebskosten-Nachzahlungen und Mahnungen",
-        "name": "1.0.18",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.18/vermieter-os-pro-1.0.18-mac.zip"
+        "version": "1.0.19",
+        "pub_date": "2026-12-07T22:49:42+01:00",
+        "notes": "Bescheinigungen genauer: § 35a mit den Spalten des amtlichen Musters und dem richtigen Nachweis-Satz, Wohnungsgeberbestätigung auch bei Untervermietung, Mietschuldenfreiheit mit Prüfhinweis bei Daueraufträgen\nQR-Code zum Bezahlen genau nach der europäischen Norm (EPC), mit dem neuen Feld „Kontoinhaber“, wenn das Konto auf einen anderen Namen lautet\nTesten und Kaufen in einem kleinen Fenster über der Seite – Preis, ein Knopf, Ihre Eingaben bleiben stehen\nUnter jeder Vorschau ein kurzer Hinweis, den Inhalt vor dem Versand zu prüfen\nHilfe › „Fehlerbericht an den Support …“ – ohne Namen, Beträge oder Bankdaten",
+        "name": "1.0.19",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-mac.zip"
       }
     }
   ]
