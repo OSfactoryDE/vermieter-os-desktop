@@ -1,31 +1,31 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.18",
-  "datum": "2026-12-03",
+  "version": "1.0.19",
+  "datum": "2026-12-07",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Im Büro und am Laptop arbeiten: Über einen gemeinsamen Ordner (etwa iCloud Drive, Dropbox, OneDrive oder ein NAS) holt sich jeder Rechner beim Öffnen den neuesten Stand – samt Belegen. Wurde auf beiden gearbeitet, fragt das Programm und zeigt, was fehlen würde",
-    "Unterlagen für den Steuerberater: Prüfliste, Übersicht, Anlage V, Einnahmen je Mieter, Schuldzinsen je Darlehen und Belege – als ZIP per E-Mail oder als Ordner",
-    "Die Betriebskostenabrechnung weist haushaltsnahe Dienstleistungen und Handwerkerleistungen nach § 35a EStG für die Steuererklärung der Mieter aus",
-    "Wohnungsgeberbestätigung und Mietschuldenfreiheitsbescheinigung mit einem Klick in der Mieterakte",
-    "QR-Code zum Bezahlen (GiroCode) auf Betriebskosten-Nachzahlungen und Mahnungen"
+    "Bescheinigungen genauer: § 35a mit den Spalten des amtlichen Musters und dem richtigen Nachweis-Satz, Wohnungsgeberbestätigung auch bei Untervermietung, Mietschuldenfreiheit mit Prüfhinweis bei Daueraufträgen",
+    "QR-Code zum Bezahlen genau nach der europäischen Norm (EPC), mit dem neuen Feld „Kontoinhaber“, wenn das Konto auf einen anderen Namen lautet",
+    "Testen und Kaufen in einem kleinen Fenster über der Seite – Preis, ein Knopf, Ihre Eingaben bleiben stehen",
+    "Unter jeder Vorschau ein kurzer Hinweis, den Inhalt vor dem Versand zu prüfen",
+    "Hilfe › „Fehlerbericht an den Support …“ – ohne Namen, Beträge oder Bankdaten"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.18/vermieter-os-pro-1.0.18-mac.zip",
-      "sha256": "901f0d50fc7496966589f754310fc93aa80a811bc79c6934e5c3f9f38e731e2e",
-      "bytes": 234524756,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-mac.zip",
+      "sha256": "a66810e1ac62362018d8a51866239e03b15acf1ba254a631f7d962457cc3cc8c",
+      "bytes": 234548838,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.18/vermieter-os-pro-1.0.18.dmg",
-        "sha256": "b47a0c088e13b763f89baa7a457fb523de5d8ea0c7fff1736fe994e6c608dbf1",
-        "bytes": 235159487
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19.dmg",
+        "sha256": "d649324d6f3d72faec5dc51c0f4a270e1d49f09f25c539e1504ac7b157eb5a87",
+        "bytes": 235186416
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.18/vermieter-os-pro-1.0.18-setup.exe",
-      "sha256": "7f9565fbceb884b5188667b4886e538a3876b3d6a9979db2512f4d9d1bc64a5b",
-      "bytes": 220658468
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-setup.exe",
+      "sha256": "5af2db142137878d2a10ba1f9e5b1ee4c4595f5aef9ad2eb4b02680dc46a42ab",
+      "bytes": 220650085
     }
   }
 }
