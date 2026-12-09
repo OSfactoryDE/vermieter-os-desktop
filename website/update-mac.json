@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.19",
+  "currentRelease": "1.0.20",
   "releases": [
     {
-      "version": "1.0.19",
+      "version": "1.0.20",
       "updateTo": {
-        "version": "1.0.19",
-        "pub_date": "2026-12-07T22:49:42+01:00",
-        "notes": "Bescheinigungen genauer: § 35a mit den Spalten des amtlichen Musters und dem richtigen Nachweis-Satz, Wohnungsgeberbestätigung auch bei Untervermietung, Mietschuldenfreiheit mit Prüfhinweis bei Daueraufträgen\nQR-Code zum Bezahlen genau nach der europäischen Norm (EPC), mit dem neuen Feld „Kontoinhaber“, wenn das Konto auf einen anderen Namen lautet\nTesten und Kaufen in einem kleinen Fenster über der Seite – Preis, ein Knopf, Ihre Eingaben bleiben stehen\nUnter jeder Vorschau ein kurzer Hinweis, den Inhalt vor dem Versand zu prüfen\nHilfe › „Fehlerbericht an den Support …“ – ohne Namen, Beträge oder Bankdaten",
-        "name": "1.0.19",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-mac.zip"
+        "version": "1.0.20",
+        "pub_date": "2026-12-09T00:34:50+01:00",
+        "notes": "Fahrtenbuch: Fahrten zu Ihren Objekten mit Datum, Ziel, Anlass und Kilometern eintragen – der Betrag rechnet sich von selbst, zählt in der Anlage V, und die Fahrtenliste gibt es als PDF für das Finanzamt\nÜbersicht: oben Ihre Zahlen und Diagramme, darunter, was ansteht\nVor und Zurück wie im Browser: kleine Pfeile über jedem Seitentitel, dazu ⌘[ und ⌘] bzw. Alt+← und Alt+→",
+        "name": "1.0.20",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.20/vermieter-os-pro-1.0.20-mac.zip"
       }
     }
   ]
