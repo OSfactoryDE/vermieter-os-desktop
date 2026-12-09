@@ -1,31 +1,29 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.19",
-  "datum": "2026-12-07",
+  "version": "1.0.20",
+  "datum": "2026-12-09",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Bescheinigungen genauer: § 35a mit den Spalten des amtlichen Musters und dem richtigen Nachweis-Satz, Wohnungsgeberbestätigung auch bei Untervermietung, Mietschuldenfreiheit mit Prüfhinweis bei Daueraufträgen",
-    "QR-Code zum Bezahlen genau nach der europäischen Norm (EPC), mit dem neuen Feld „Kontoinhaber“, wenn das Konto auf einen anderen Namen lautet",
-    "Testen und Kaufen in einem kleinen Fenster über der Seite – Preis, ein Knopf, Ihre Eingaben bleiben stehen",
-    "Unter jeder Vorschau ein kurzer Hinweis, den Inhalt vor dem Versand zu prüfen",
-    "Hilfe › „Fehlerbericht an den Support …“ – ohne Namen, Beträge oder Bankdaten"
+    "Fahrtenbuch: Fahrten zu Ihren Objekten mit Datum, Ziel, Anlass und Kilometern eintragen – der Betrag rechnet sich von selbst, zählt in der Anlage V, und die Fahrtenliste gibt es als PDF für das Finanzamt",
+    "Übersicht: oben Ihre Zahlen und Diagramme, darunter, was ansteht",
+    "Vor und Zurück wie im Browser: kleine Pfeile über jedem Seitentitel, dazu ⌘[ und ⌘] bzw. Alt+← und Alt+→"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-mac.zip",
-      "sha256": "a66810e1ac62362018d8a51866239e03b15acf1ba254a631f7d962457cc3cc8c",
-      "bytes": 234548838,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.20/vermieter-os-pro-1.0.20-mac.zip",
+      "sha256": "a9abe7504fcac7a93a80d4893583acb15c28869bb6189c00c99cd1541e656a2c",
+      "bytes": 234573509,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19.dmg",
-        "sha256": "d649324d6f3d72faec5dc51c0f4a270e1d49f09f25c539e1504ac7b157eb5a87",
-        "bytes": 235186416
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.20/vermieter-os-pro-1.0.20.dmg",
+        "sha256": "627ce15880f599bcfecb1dcaff83c72c746e99349f4e6a806d07e99e26e6ef55",
+        "bytes": 235239324
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.19/vermieter-os-pro-1.0.19-setup.exe",
-      "sha256": "5af2db142137878d2a10ba1f9e5b1ee4c4595f5aef9ad2eb4b02680dc46a42ab",
-      "bytes": 220650085
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.20/vermieter-os-pro-1.0.20-setup.exe",
+      "sha256": "cdeb2c29d3c332ed4ac104f328f611041ff207d5b054569f1750475d3a1a05ea",
+      "bytes": 220677881
     }
   }
 }
