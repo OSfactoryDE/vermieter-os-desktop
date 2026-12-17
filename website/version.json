@@ -1,29 +1,27 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.21",
-  "datum": "2026-12-14",
+  "version": "1.0.22",
+  "datum": "2026-12-17",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Sicherungsordner auf einem USB-Stick: Fehlt der Stick oder ist er voll, steht das auf der Übersicht, und das Programm sichert so lange auf diesem Rechner; steckt der Stick wieder, geht es dort weiter",
-    "Einstellungen: oben rechts auf jeder Seite stehen jetzt Ihre Version und der Knopf „Nach Updates suchen“",
-    "Sicherung zurückspielen: Scheitert es, etwa weil der Platz nicht reicht, arbeiten Sie mit Ihrem bisherigen Stand weiter"
+    "Kleine Pflege im Hintergrund – alles bleibt, wie Sie es aus Version 1.0.21 kennen."
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.21/vermieter-os-pro-1.0.21-mac.zip",
-      "sha256": "d5ea23bf8647ee385ddb470731afaeaabdb0c836cf8dd76c6c101c483e1e82fe",
-      "bytes": 234582898,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.22/vermieter-os-pro-1.0.22-mac.zip",
+      "sha256": "eb625ba7470f6e0af712578453ac9f03973a21ec5b2b4735593888913d2f7875",
+      "bytes": 234583067,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.21/vermieter-os-pro-1.0.21.dmg",
-        "sha256": "1731a39b9f37b57f516034d1cb7efd33ca6f5e8609c34a34bda2fd00f1fa804a",
-        "bytes": 235241693
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.22/vermieter-os-pro-1.0.22.dmg",
+        "sha256": "0395a3c1ebe40a6293386954f1d5f1a6a81f6ebd92cd53fe8e1c8ed4c686dd99",
+        "bytes": 235246518
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.21/vermieter-os-pro-1.0.21-setup.exe",
-      "sha256": "debbfa81ad3876b1b40f2738eb845aeba5233fa35724c3040f841a9e8a531f2b",
-      "bytes": 220675674
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.22/vermieter-os-pro-1.0.22-setup.exe",
+      "sha256": "9920224f169629249e3e381bf31a5a3968bed1fcf3ed5ba16f4cd41ffca9b6e4",
+      "bytes": 220697206
     }
   }
 }
