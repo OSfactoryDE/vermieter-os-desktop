@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.21",
+  "currentRelease": "1.0.22",
   "releases": [
     {
-      "version": "1.0.21",
+      "version": "1.0.22",
       "updateTo": {
-        "version": "1.0.21",
-        "pub_date": "2026-12-14T21:25:48+01:00",
-        "notes": "Sicherungsordner auf einem USB-Stick: Fehlt der Stick oder ist er voll, steht das auf der Übersicht, und das Programm sichert so lange auf diesem Rechner; steckt der Stick wieder, geht es dort weiter\nEinstellungen: oben rechts auf jeder Seite stehen jetzt Ihre Version und der Knopf „Nach Updates suchen“\nSicherung zurückspielen: Scheitert es, etwa weil der Platz nicht reicht, arbeiten Sie mit Ihrem bisherigen Stand weiter",
-        "name": "1.0.21",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.21/vermieter-os-pro-1.0.21-mac.zip"
+        "version": "1.0.22",
+        "pub_date": "2026-12-17T12:54:15+01:00",
+        "notes": "Kleine Pflege im Hintergrund – alles bleibt, wie Sie es aus Version 1.0.21 kennen.",
+        "name": "1.0.22",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.22/vermieter-os-pro-1.0.22-mac.zip"
       }
     }
   ]
