@@ -1,32 +1,31 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.23",
-  "datum": "2026-12-23",
+  "version": "1.0.24",
+  "datum": "2026-12-29",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Mieter, die schon lange bei Ihnen wohnen: Beim Anlegen trägt „Miete bezahlt bis“ alle Monate bis dahin auf einmal als bezahlt ein",
-    "Rechte Maustaste in jedem Feld: Ausschneiden, Kopieren, Einfügen und Alles auswählen",
-    "Mieter mit Einzug vor 2015: Mieterakte, Übersicht und Fristen gehen wieder auf; eine Kaution von vor 2001 lässt sich speichern",
-    "Übersicht: „Offen“ zeigt einen Rückstand auch dann, wenn der Mieter den nächsten Monat schon bezahlt hat",
-    "Neue Versionen: Das Programm fragt einmal auf der Übersicht, ob es sie installieren soll – „Später“ gibt eine Woche Ruhe",
-    "„Nach Updates suchen“ zeigt nach einem Update gleich den neuesten Stand"
+    "Neues Jahr: Wiederkehrende Ausgaben übernehmen Sie mit einem Klick aus dem Vorjahr, die leere Seite führt hin",
+    "Kontoauszug: Geld von Ihrem eigenen zweiten Konto gilt als Umbuchung, nicht als Miete",
+    "Nach einer Neuinstallation begrüßt Sie das Programm mit „Willkommen zurück“ – Ihre Daten sind noch da",
+    "Neue Lizenzschlüssel aus unserem eigenen Shop; ältere Schlüssel gelten weiter",
+    "Leere Seiten zeigen den ersten Schritt: Objekt oder Mieter anlegen mit einem Klick"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.23/vermieter-os-pro-1.0.23-mac.zip",
-      "sha256": "32636455a63281646e97547932d955e3a984fd232246f91b90e7d4697194a1a3",
-      "bytes": 234590283,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24-mac.zip",
+      "sha256": "132939db6739b3fbe64fbb12903867aac912d6a2727a3901def47bfeb985ded3",
+      "bytes": 234605846,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.23/vermieter-os-pro-1.0.23.dmg",
-        "sha256": "90449aaaab08c84b61d3c7dfb7ee6669f915eb59d2c119ad2758ca165c857270",
-        "bytes": 235202804
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24.dmg",
+        "sha256": "f2067cb616be88155e989a2c7ad0e1188b27a54473e019136b346be9790eab7f",
+        "bytes": 235237572
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.23/vermieter-os-pro-1.0.23-setup.exe",
-      "sha256": "b0c79dbbf5e8a8f7c66ad3c95898f360358988683136b5e9df2010b62e18a421",
-      "bytes": 220700716
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24-setup.exe",
+      "sha256": "e631abfe222adbd3c62cca4b545ae10349693479f00b1fddf31bb6b77de76ff9",
+      "bytes": 220707877
     }
   }
 }
