@@ -1,31 +1,27 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.24",
-  "datum": "2026-12-29",
+  "version": "1.0.25",
+  "datum": "2026-12-30",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Neues Jahr: Wiederkehrende Ausgaben übernehmen Sie mit einem Klick aus dem Vorjahr, die leere Seite führt hin",
-    "Kontoauszug: Geld von Ihrem eigenen zweiten Konto gilt als Umbuchung, nicht als Miete",
-    "Nach einer Neuinstallation begrüßt Sie das Programm mit „Willkommen zurück“ – Ihre Daten sind noch da",
-    "Neue Lizenzschlüssel aus unserem eigenen Shop; ältere Schlüssel gelten weiter",
-    "Leere Seiten zeigen den ersten Schritt: Objekt oder Mieter anlegen mit einem Klick"
+    "Lizenzschlüssel: Haben Sie aus der Kaufmail etwas mehr als den Schlüssel kopiert, findet das Programm ihn trotzdem und schaltet frei"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24-mac.zip",
-      "sha256": "132939db6739b3fbe64fbb12903867aac912d6a2727a3901def47bfeb985ded3",
-      "bytes": 234605846,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25-mac.zip",
+      "sha256": "09f5dec42b68050fa0758918a6746df3949d4616e665901ed6fcc471d6b96552",
+      "bytes": 234607100,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24.dmg",
-        "sha256": "f2067cb616be88155e989a2c7ad0e1188b27a54473e019136b346be9790eab7f",
-        "bytes": 235237572
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25.dmg",
+        "sha256": "b9d1adb56605e79c0a6fe8cfe10195c9d8738a08987d5e9f5087d17cf4cc5dac",
+        "bytes": 235243010
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24-setup.exe",
-      "sha256": "e631abfe222adbd3c62cca4b545ae10349693479f00b1fddf31bb6b77de76ff9",
-      "bytes": 220707877
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25-setup.exe",
+      "sha256": "2c93a421db86dbef9f95c6b80b02cc6ab76321b4a630620591fe9f402a81163d",
+      "bytes": 220758923
     }
   }
 }
