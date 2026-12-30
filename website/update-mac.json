@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.24",
+  "currentRelease": "1.0.25",
   "releases": [
     {
-      "version": "1.0.24",
+      "version": "1.0.25",
       "updateTo": {
-        "version": "1.0.24",
-        "pub_date": "2026-12-29T19:08:47+01:00",
-        "notes": "Neues Jahr: Wiederkehrende Ausgaben übernehmen Sie mit einem Klick aus dem Vorjahr, die leere Seite führt hin\nKontoauszug: Geld von Ihrem eigenen zweiten Konto gilt als Umbuchung, nicht als Miete\nNach einer Neuinstallation begrüßt Sie das Programm mit „Willkommen zurück“ – Ihre Daten sind noch da\nNeue Lizenzschlüssel aus unserem eigenen Shop; ältere Schlüssel gelten weiter\nLeere Seiten zeigen den ersten Schritt: Objekt oder Mieter anlegen mit einem Klick",
-        "name": "1.0.24",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.24/vermieter-os-pro-1.0.24-mac.zip"
+        "version": "1.0.25",
+        "pub_date": "2026-12-30T15:13:22+01:00",
+        "notes": "Lizenzschlüssel: Haben Sie aus der Kaufmail etwas mehr als den Schlüssel kopiert, findet das Programm ihn trotzdem und schaltet frei",
+        "name": "1.0.25",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25-mac.zip"
       }
     }
   ]
