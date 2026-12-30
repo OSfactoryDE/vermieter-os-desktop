@@ -1,27 +1,29 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "datum": "2026-12-30",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Lizenzschlüssel: Haben Sie aus der Kaufmail etwas mehr als den Schlüssel kopiert, findet das Programm ihn trotzdem und schaltet frei"
+    "Ein Datum tippen wie auf Papier: 3.10.26, 3.10.2026 oder nur 3.10.",
+    "Freischalten und neue Versionen: Auf langsamen Rechnern wartet das Programm länger und sagt, dass es dauern kann",
+    "Kein Klick geht mehr verloren, wenn das Programm gerade speichert"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25-mac.zip",
-      "sha256": "09f5dec42b68050fa0758918a6746df3949d4616e665901ed6fcc471d6b96552",
-      "bytes": 234607100,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26-mac.zip",
+      "sha256": "0d7e121868b6922e13425197a89aba50bc8024e7f3ea46b0a26e995694731460",
+      "bytes": 234618284,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25.dmg",
-        "sha256": "b9d1adb56605e79c0a6fe8cfe10195c9d8738a08987d5e9f5087d17cf4cc5dac",
-        "bytes": 235243010
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26.dmg",
+        "sha256": "874bc1e10354b588ae0ba4f9f42ca336302ad6b385a6e1b23077cb1ff39d6c15",
+        "bytes": 235261192
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.25/vermieter-os-pro-1.0.25-setup.exe",
-      "sha256": "2c93a421db86dbef9f95c6b80b02cc6ab76321b4a630620591fe9f402a81163d",
-      "bytes": 220758923
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26-setup.exe",
+      "sha256": "f714c881ecda4ec81a1979950cf95ce913e0d13ba3dca517379f352576069d9b",
+      "bytes": 224438375
     }
   }
 }
