@@ -1,14 +1,14 @@
 {
-  "currentRelease": "1.0.26",
+  "currentRelease": "1.0.27",
   "releases": [
     {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "updateTo": {
-        "version": "1.0.26",
-        "pub_date": "2026-12-30T18:18:45+01:00",
-        "notes": "Ein Datum tippen wie auf Papier: 3.10.26, 3.10.2026 oder nur 3.10.\nFreischalten und neue Versionen: Auf langsamen Rechnern wartet das Programm länger und sagt, dass es dauern kann\nKein Klick geht mehr verloren, wenn das Programm gerade speichert",
-        "name": "1.0.26",
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26-mac.zip"
+        "version": "1.0.27",
+        "pub_date": "2026-12-31T15:52:37+01:00",
+        "notes": "Ausgaben ohne Haus: Das Programm sagt es, wenn umlagefähige Kosten in keine Betriebskostenabrechnung kommen\nBasiszinssatz 2027: Mahnungen rechnen ab 1. Januar mit dem neuen Satz der Bundesbank",
+        "name": "1.0.27",
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.27/vermieter-os-pro-1.0.27-mac.zip"
       }
     }
   ]
