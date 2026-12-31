@@ -1,29 +1,28 @@
 {
   "produkt": "Vermieter OS Pro",
-  "version": "1.0.26",
-  "datum": "2026-12-30",
+  "version": "1.0.27",
+  "datum": "2026-12-31",
   "download": "https://os-factory.de/vermieter-os-desktop/aktualisieren/",
   "neu": [
-    "Ein Datum tippen wie auf Papier: 3.10.26, 3.10.2026 oder nur 3.10.",
-    "Freischalten und neue Versionen: Auf langsamen Rechnern wartet das Programm länger und sagt, dass es dauern kann",
-    "Kein Klick geht mehr verloren, wenn das Programm gerade speichert"
+    "Ausgaben ohne Haus: Das Programm sagt es, wenn umlagefähige Kosten in keine Betriebskostenabrechnung kommen",
+    "Basiszinssatz 2027: Mahnungen rechnen ab 1. Januar mit dem neuen Satz der Bundesbank"
   ],
   "pakete": {
     "mac": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26-mac.zip",
-      "sha256": "0d7e121868b6922e13425197a89aba50bc8024e7f3ea46b0a26e995694731460",
-      "bytes": 234618284,
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.27/vermieter-os-pro-1.0.27-mac.zip",
+      "sha256": "29a02bf3431609fc90cf291c089f7f5a6bc6d5c9d45a98b2d34d5544742c45d1",
+      "bytes": 234626056,
       "feed": "https://os-factory.de/vermieter-os-desktop/update-mac.json",
       "dmg": {
-        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26.dmg",
-        "sha256": "874bc1e10354b588ae0ba4f9f42ca336302ad6b385a6e1b23077cb1ff39d6c15",
-        "bytes": 235261192
+        "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.27/vermieter-os-pro-1.0.27.dmg",
+        "sha256": "1572d41f0da2c7a9717938da3da83a767f120ee12bced9ca0cfd81bfc3563ce2",
+        "bytes": 235259180
       }
     },
     "windows": {
-      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.26/vermieter-os-pro-1.0.26-setup.exe",
-      "sha256": "f714c881ecda4ec81a1979950cf95ce913e0d13ba3dca517379f352576069d9b",
-      "bytes": 224438375
+      "url": "https://github.com/OSfactoryDE/vermieter-os-desktop/releases/download/v1.0.27/vermieter-os-pro-1.0.27-setup.exe",
+      "sha256": "b69f5d9632794bc58b775d7399d2d0c00dac916dc41363c4108970d38521e561",
+      "bytes": 224444818
     }
   }
 }
